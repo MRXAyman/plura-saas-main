@@ -37,15 +37,11 @@ Check out the live demo of Plura here: [Live Preview](http://Plura-demo.vercel.a
 ## 🛠️ Installation
 To run Plura locally, follow these steps:
 
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/Suhaib3100-29/Plura.git
-    ```
-2. Install dependencies:
+1. Install dependencies:
     ```bash
     npm install
     ```
-3. Set up environment variables in a `.env` file:
+2. Set up environment variables in a `.env` file:
     ```
    # app
     NEXT_PUBLIC_APP_DOMAIN=
@@ -59,21 +55,13 @@ To run Plura locally, follow these steps:
     DATABASE_URL=
     ```
 
-4. Run the development server:
+3. Run the development server:
     ```bash
     npm run dev
     ```
 
-## ☕ Buy Me a Coffee
-If you enjoy using Plura, consider supporting my work!  
-[Buy Me a Coffee ☕](https://buymeacoffee.com/suhaibking7)
 
-## 📜 License
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-## 💬 Contact
-If you have any questions or feedback, feel free to reach out via [GitHub Issues](https://github.com/Suhaib3100-29/Plura/issues).
 
----
 
-Built with ❤️ by [Suhaib3100](https://suhaib.protool.co.in/)
+Built with ❤️ by Ayman Bouakaz
